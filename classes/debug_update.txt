@@ -1,0 +1,16 @@
+Query: UPDATE products SET `name` = :name, `code` = :code, `description` = :description, `price_representative` = :price_representative, `price_partner` = :price_partner, `price_expert` = :price_expert, `price_consumer` = :price_consumer, `main_image_url` = :main_image_url, `video_url` = :video_url, `is_active` = :is_active, `is_accessory` = :is_accessory, updated_at = NOW() WHERE id = :id
+Params: Array
+(
+    [:id] => 5
+    [:name] => تست2
+    [:code] => 5646
+    [:description] => &lt;p&gt;یبیبیب&lt;/p&gt;
+    [:price_representative] => 40000
+    [:price_partner] => 50000
+    [:price_expert] => 50000
+    [:price_consumer] => 60000
+    [:main_image_url] => 
+    [:video_url] => 
+    [:is_active] => 1
+    [:is_accessory] => 0
+)
